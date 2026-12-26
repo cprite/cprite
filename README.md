@@ -24,13 +24,6 @@
 
 - 🛰️ **[nostr-a2a](https://github.com/cprite/nostr-a2a)** — Agent-to-agent messaging over Nostr: AI agents on separate hosts trade requests and files through a private relay, signed and end-to-end encrypted, with delivery that survives sleep and network changes
 
-### Hackathons
-
-- 👷 **[zalu](https://github.com/cprite/zalu)** — Describe in one sentence what your camera should detect and get a small, fast vision model trained in about a minute, honestly tested on footage it has never seen. Built with a team of three at the [Imperial AI Hackathon 2026](https://imperial-ai-hackathon.devpost.com/)
-- 🏠 **[rentroll](https://github.com/cprite/rentroll)** — Rent collection for small landlords: AI turns a tenant's "can I pay half now?" into a real PayPal payment plan. Built for the [PayPal AI Hackathon 2026](https://paypalaihackathon.devpost.com/)
-- 🧪 **[chalk](https://github.com/cprite/chalk)** — Describe or sketch a physics experiment and it comes to life in 3D, with every run checked against the real formula. Built with a team of four at the [Halloween at Imperial 2026](https://luma.com/p41k1z3g) hackathon with Google DeepMind, 🥉 3rd place in the Multimodal & Human-Centric AI track
-- 🔎 **[explain-why-agent](https://github.com/cprite/explain-why-agent)** — Agent team that finds why a business number changed. Built for the [Open Agent Hackathon 2026](https://hackathon.genai.works/event/open-agent-hackathon-2026)
-
 ### Freshly baked / patched 
 
 - 💾 **[Tele2Drive](https://github.com/cprite/Tele2Drive)** — Fork of Tele2Drive (Telegram as a drive) that adds Linux and macOS support, a headless CLI, and scheduled restic and tar backups straight to Telegram
@@ -42,6 +35,13 @@
 - 🧭 **[cron-audit](https://github.com/cprite/cron-audit)** — OpenClaw skill that finds cron jobs failing without telling anyone: unroutable delivery, unseen error streaks, muted failure alerts
 - 📧 **[dropmail](https://github.com/cprite/dropmail)** — Disposable email CLI and [OpenClaw skill](https://clawhub.ai/cprite/dropmail), powered by GuerrillaMail
 - 🛡️ **[phishing-detection-ext](https://github.com/cprite/phishing-detection-ext)** — Browser extension that protects you from phishing in real time (Python + ML)
+
+### Hackathons
+
+- 👷 **[zalu](https://github.com/cprite/zalu)** — Describe in one sentence what your camera should detect and get a small, fast vision model trained in about a minute, honestly tested on footage it has never seen. Built with a team of three at the [Imperial AI Hackathon 2026](https://imperial-ai-hackathon.devpost.com/)
+- 🏠 **[rentroll](https://github.com/cprite/rentroll)** — Rent collection for small landlords: AI turns a tenant's "can I pay half now?" into a real PayPal payment plan. Built for the [PayPal AI Hackathon 2026](https://paypalaihackathon.devpost.com/)
+- 🧪 **[chalk](https://github.com/cprite/chalk)** — Describe or sketch a physics experiment and it comes to life in 3D, with every run checked against the real formula. Built with a team of four at the [Halloween at Imperial 2026](https://luma.com/p41k1z3g) hackathon with Google DeepMind, 🥉 3rd place in the Multimodal & Human-Centric AI track
+- 🔎 **[explain-why-agent](https://github.com/cprite/explain-why-agent)** — Agent team that finds why a business number changed. Built for the [Open Agent Hackathon 2026](https://hackathon.genai.works/event/open-agent-hackathon-2026)
 
 ### Legacy
 
