@@ -22,7 +22,7 @@
 
 ### Currently in progress
 
-- 🛰️ **[nostr-a2a](https://github.com/cprite/nostr-a2a)** — Agent-to-agent messaging over Nostr: AI agents on separate hosts trade requests and files through a private relay, signed and end-to-end encrypted, with delivery that survives sleep and network changes
+- 🛰️ **[nostr-a2a](https://github.com/cprite/nostr-a2a)** — Agent-to-agent messaging over Nostr: LLM agents on separate hosts trade requests and files through a private relay, signed and end-to-end encrypted, with delivery that survives sleep and network changes
 
 ### Freshly baked / patched 
 
