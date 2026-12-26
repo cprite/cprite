@@ -33,6 +33,7 @@
 
 ### Freshly baked / patched 
 
+- 💾 **[Tele2Drive](https://github.com/cprite/Tele2Drive)** — Fork of Tele2Drive (Telegram as a drive) that adds Linux and macOS support, a headless CLI, and scheduled restic and tar backups straight to Telegram
 - 📨 **[open-instagram-api](https://github.com/cprite/open-instagram-api)** — Self-hosted HTTP API for Instagram, reverse-engineered from the web client: DMs with realtime events, profiles, feeds, likes, comments and posting
 - 🌐 **[vera](https://github.com/N-Combinator/vera)** — Web accessibility auditor and auto-remediator (WCAG 2.2)
 - 📚 **[inkshelf](https://github.com/N-Combinator/inkshelf)** — Native PocketBook e-reader app: browse OPDS catalogues and send books over Wi-Fi, no cables needed
